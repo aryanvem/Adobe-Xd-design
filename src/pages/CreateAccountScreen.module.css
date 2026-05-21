@@ -1,0 +1,150 @@
+.screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #f7f8f9;
+  overflow: hidden;
+}
+
+/* ── Scrollable form area ── */
+.scrollArea {
+  flex: 1;
+  overflow-y: auto;
+  padding: 52px 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  /* Hide scrollbar visually */
+  scrollbar-width: none;
+}
+.scrollArea::-webkit-scrollbar {
+  display: none;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1a2e;
+  line-height: 1.3;
+  letter-spacing: -0.3px;
+  margin-bottom: 8px;
+}
+
+/* ── Field ── */
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #6c25ff;
+  letter-spacing: 0.1px;
+}
+
+.required {
+  color: #e53935;
+  margin-left: 2px;
+}
+
+.input {
+  background-color: #ffffff;
+  border: 1px solid #d8d8d8;
+  border-radius: 6px;
+  padding: 14px 16px;
+  font-size: 14px;
+  font-family: "Poppins", sans-serif;
+  color: #1a1a2e;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.input:focus {
+  border-color: #6c25ff;
+}
+
+/* ── Agency radio ── */
+.agencyGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.agencyQuestion {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1a1a2e;
+}
+
+.radioRow {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+.radioLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #1a1a2e;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Hide native radio */
+.radioNative {
+  display: none;
+}
+
+/* Custom radio circle */
+.radioCustom {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid #c0c0c0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.radioNative:checked + .radioCustom {
+  border-color: #6c25ff;
+  background-color: #6c25ff;
+  box-shadow: inset 0 0 0 3px #ffffff;
+}
+
+/* ── Sticky footer ── */
+.footer {
+  padding: 20px 24px 48px;
+  background-color: #f7f8f9;
+  flex-shrink: 0;
+}
+
+.btnCreate {
+  width: 100%;
+  padding: 17px 24px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+  border: none;
+  background-color: #6c25ff;
+  color: #ffffff;
+  letter-spacing: 0.1px;
+  transition: filter 0.2s ease, transform 0.1s ease;
+}
+
+.btnCreate:hover {
+  filter: brightness(1.1);
+}
+
+.btnCreate:active {
+  transform: scale(0.98);
+}

@@ -1,0 +1,57 @@
+/* ── Reset ── */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ── Root ── */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #cbcbcb;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+#root {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* ── Phone Frame ── */
+.phone-frame {
+  width: 390px;
+  min-height: 844px;
+  background-color: #f7f8f9;
+  border-radius: 40px;
+  box-shadow:
+    0 32px 80px rgba(0, 0, 0, 0.35),
+    0 8px 24px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* ── Mobile: fill screen ── */
+@media (max-width: 430px) {
+  body {
+    background-color: #ffffff;
+    padding: 0;
+  }
+
+  .phone-frame {
+    width: 100vw;
+    min-height: 100dvh;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}
